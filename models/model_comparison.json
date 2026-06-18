@@ -1,0 +1,58 @@
+[
+  {
+    "model": "Random Forest",
+    "accuracy": 0.7,
+    "precision": 0.7817,
+    "recall": 0.7929,
+    "f1": 0.7872,
+    "roc_auc": 0.7818
+  },
+  {
+    "model": "Gradient Boosting",
+    "accuracy": 0.765,
+    "precision": 0.8121,
+    "recall": 0.8643,
+    "f1": 0.8374,
+    "roc_auc": 0.7667
+  },
+  {
+    "model": "Logistic Regression",
+    "accuracy": 0.675,
+    "precision": 0.8378,
+    "recall": 0.6643,
+    "f1": 0.741,
+    "roc_auc": 0.76
+  },
+  {
+    "model": "SVM (RBF)",
+    "accuracy": 0.7,
+    "precision": 0.8448,
+    "recall": 0.7,
+    "f1": 0.7656,
+    "roc_auc": 0.7781
+  },
+  {
+    "model": "K-Nearest Neighbors",
+    "accuracy": 0.705,
+    "precision": 0.7425,
+    "recall": 0.8857,
+    "f1": 0.8078,
+    "roc_auc": 0.6926
+  },
+  {
+    "model": "Decision Tree",
+    "accuracy": 0.63,
+    "precision": 0.8,
+    "recall": 0.6286,
+    "f1": 0.704,
+    "roc_auc": 0.6462
+  },
+  {
+    "model": "AdaBoost",
+    "accuracy": 0.705,
+    "precision": 0.7718,
+    "recall": 0.8214,
+    "f1": 0.7958,
+    "roc_auc": 0.745
+  }
+]
